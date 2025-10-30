@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "HandTrackingProject",
+			"path": "."
+		},
+		{
+			"name": "selfies-and-video-dataset-4-000-people",
+			"path": "../../Downloads/selfies-and-video-dataset-4-000-people"
+		}
+	],
+	"settings": {}
+}
